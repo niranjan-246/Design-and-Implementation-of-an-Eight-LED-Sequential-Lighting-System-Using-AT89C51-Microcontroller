@@ -64,6 +64,8 @@ Eight-LED-Sequential-Lighting/ │ ├── README.md │ ├── src/ │ �
 
 ## Output
 <img width="2413" height="1357" alt="image" src="https://github.com/user-attachments/assets/3f24a117-52a5-49bf-849b-922a4a561cd9" />
+<img width="979" height="972" alt="WhatsApp Image 2026-12-02 at 10 43 17 AM" src="https://github.com/user-attachments/assets/a37eb692-efb9-45c4-a3aa-930b30200f11" />
+
 
 
 ## Result
